@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The folders FileProvider shares, both in the app's cache: where a photo taken with Take photo waits until it is
+  copied in, and where a project's ZIP archive waits while it is shared
+-->
+<paths>
+    <cache-path name="camera" path="camera/" />
+    <cache-path name="shares" path="shares/" />
+</paths>

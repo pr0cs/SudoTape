@@ -1,0 +1,28 @@
+# Working files: build logs, screenshots, captures
+scratch/
+
+# Editor droppings
+*.swp
+*~
+.DS_Store
+
+# Android Studio / Gradle (Studio's own project .gitignore)
+*.iml
+.gradle
+.kotlin
+/local.properties
+/.idea/
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# A coding agent's machine-specific settings
+.claude/settings.local.json
+
+# Signing keys are secrets and never go into git
+*.jks
+*.keystore

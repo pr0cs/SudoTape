@@ -1,0 +1,152 @@
+<resources>
+    <string name="app_name">SudoTape</string>
+    <string name="choose_photos">Choose photos</string>
+    <string name="new_project">New project</string>
+    <!-- Confirms the name box for a new project -->
+    <string name="create">Create</string>
+    <!-- The top of the screen for photos shared from another app: "Add 3 photos to…" -->
+    <plurals name="add_photos_to">
+        <item quantity="one">Add %1$d photo to…</item>
+        <item quantity="other">Add %1$d photos to…</item>
+    </plurals>
+    <string name="photos_are_copied">SudoTape keeps its own copies. The originals stay where they are.</string>
+    <string name="no_projects_to_add_to">No projects yet. Start a new one with these photos.</string>
+    <string name="no_projects">No projects yet. Take a photo or choose some to start one.</string>
+    <string name="take_photo">Take photo</string>
+    <string name="close_menu">Close</string>
+    <string name="camera_failed">The camera could not be opened.</string>
+    <string name="back">Back</string>
+    <string name="photo_unopenable">This photo could not be opened.</string>
+    <string name="rename_project">Rename project</string>
+    <string name="rename_photo">Rename photo</string>
+    <string name="photo_number">Photo %1$d</string>
+    <string name="add_photos">Add photos</string>
+    <string name="project_unreadable">This project could not be opened.</string>
+    <string name="rename">Rename</string>
+    <!-- Under the rename field: how long the name is, of the most it may be: "28 / 50" -->
+    <string name="name_length">%1$d / %2$d</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="close_selection">Stop selecting</string>
+    <string name="selected_count">%1$d selected</string>
+    <string name="delete_failed">Not everything could be deleted.</string>
+    <!-- One item is named: Delete "blue room"? -->
+    <string name="delete_named_title">Delete \"%1$s\"?</string>
+    <plurals name="delete_projects_title">
+        <item quantity="one">Delete %1$d project?</item>
+        <item quantity="other">Delete %1$d projects?</item>
+    </plurals>
+    <plurals name="delete_photos_title">
+        <item quantity="one">Delete %1$d photo?</item>
+        <item quantity="other">Delete %1$d photos?</item>
+    </plurals>
+    <!-- "4 photos and 23 markers will be permanently deleted." -->
+    <string name="delete_loss">%1$s and %2$s will be permanently deleted.</string>
+    <!-- The same, when none of the photos has a marker: they hold no work, so deleting them is safe -->
+    <string name="delete_loss_unmarked">%1$s with no markers applied will be permanently deleted.</string>
+    <!-- Its own paragraph, in capitals: a delete is final -->
+    <string name="delete_cannot_be_undone">This CANNOT be undone.</string>
+    <plurals name="photos_count">
+        <item quantity="one">%1$d photo</item>
+        <item quantity="other">%1$d photos</item>
+    </plurals>
+    <plurals name="markers_count">
+        <item quantity="one">%1$d marker</item>
+        <item quantity="other">%1$d markers</item>
+    </plurals>
+    <string name="delete_last_photos">Nothing would be left in \"%1$s\", so the project will be deleted too.</string>
+    <!-- Shown only when every photo deleted has an original elsewhere: none was taken in SudoTape and kept only here -->
+    <string name="delete_originals_safe">The original photos in the gallery remain unaffected by this deletion.</string>
+    <string name="save_failed">The project could not be saved.</string>
+    <string name="handles">Handles</string>
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
+    <!-- The label of the marker settings sheet's text field: what the marker's label says -->
+    <string name="value">Value</string>
+    <string name="delete_marker">Delete marker</string>
+    <!-- The marker sheet's groups, one shown at a time -->
+    <string name="colour">Colour</string>
+    <string name="width">Width</string>
+    <string name="line">Line</string>
+    <string name="line_solid">Solid</string>
+    <string name="line_dashed">Dashed</string>
+    <string name="ends">Ends</string>
+    <!-- The end caps, 2012's names: Concave is an arrowhead pointing out of the end, Convex one pointing in -->
+    <string name="cap_flush">Flush</string>
+    <string name="cap_circle">Circle</string>
+    <string name="cap_square">Square</string>
+    <string name="cap_convex">Convex</string>
+    <string name="cap_concave">Concave</string>
+    <string name="cap_tee">Tee</string>
+    <!-- Which end of a marker a cap picker is for, as a screen reader names it: "Left end: Tee" -->
+    <string name="left_end">Left end</string>
+    <string name="right_end">Right end</string>
+    <string name="top_end">Top end</string>
+    <string name="bottom_end">Bottom end</string>
+    <string name="label">Label</string>
+    <!-- Which side of its line a label sits on, as seen on the photo -->
+    <string name="label_above">Above</string>
+    <string name="label_below">Below</string>
+    <!-- Which way a label reads: always readable, or along the line as it was drawn (maybe upside down) -->
+    <string name="label_upright">Upright</string>
+    <string name="label_along_line">Along line</string>
+    <!-- The marker sheet's star: new markers will be drawn in the open marker's style -->
+    <string name="make_default">Use this style for new markers</string>
+    <string name="default_made">New markers will look like this</string>
+    <string name="settings">Settings</string>
+    <string name="reset_marker_style">Reset marker style to defaults</string>
+    <string name="reset_marker_style_detail">New markers go back to the built-in style. Markers already drawn keep theirs.</string>
+    <string name="marker_style_is_built_in">New markers use the built-in style. Set your own with the star on a marker.</string>
+    <string name="marker_style_reset">New markers will use the built-in style</string>
+    <!-- The colour swatches, as a screen reader names them -->
+    <string name="colour_red">Red</string>
+    <string name="colour_yellow">Yellow</string>
+    <string name="colour_green">Green</string>
+    <string name="colour_cyan">Cyan</string>
+    <string name="colour_blue">Blue</string>
+    <string name="colour_magenta">Magenta</string>
+    <string name="colour_white">White</string>
+    <string name="colour_black">Black</string>
+    <!-- The editor's Export: the photo with its markers, saved as an image in the gallery -->
+    <string name="export">Export to gallery</string>
+    <string name="share">Share</string>
+    <!-- The home grid's Share: each selected project goes as a ZIP archive of its photos and markers -->
+    <string name="share_as_archive">Share as archive</string>
+    <plurals name="share_archives_title">
+        <item quantity="one">Send %1$d project as a ZIP archive</item>
+        <item quantity="other">Send %1$d projects as ZIP archives</item>
+    </plurals>
+    <string name="archive_failed">The archive could not be made.</string>
+    <!-- Importing a project from a ZIP archive made by Share: a new project, with its photos and markers -->
+    <string name="import_archive">Import archive</string>
+    <string name="importing_archive">Importing the project…</string>
+    <string name="not_an_archive">This file is not a SudoTape project archive.</string>
+    <string name="archive_from_newer">This project was made by a newer SudoTape. Update SudoTape to open it.</string>
+    <string name="archive_too_big">The archive is too big to import, or the phone is short of space.</string>
+    <string name="archive_unreadable">The archive could not be read.</string>
+    <string name="exported">Saved to Pictures/%1$s</string>
+    <!-- Settings, for information only: where Export and Share leave their images -->
+    <string name="exports_folder">Exported and shared images</string>
+    <string name="exports_folder_detail">Each Export and each Share also saves the image in Pictures/%1$s.</string>
+    <string name="export_failed">The image could not be exported.</string>
+    <!-- Export of the photos selected in a grid: "8 images saved to Pictures/SudoTape Exports" -->
+    <plurals name="images_saved">
+        <item quantity="one">%1$d image saved to Pictures/%2$s</item>
+        <item quantity="other">%1$d images saved to Pictures/%2$s</item>
+    </plurals>
+    <!-- An export's file name: "blue room - Photo 2" -->
+    <string name="export_name">%1$s - %2$s</string>
+    <!-- Settings: whether photos taken with Take photo are also kept in the phone's gallery -->
+    <string name="save_taken_to_gallery">Save photos taken in SudoTape to the gallery</string>
+    <string name="taken_kept_here">Off: photos you take are kept only in SudoTape. Deleting them there deletes them for good.</string>
+    <string name="taken_kept_in_gallery">On: photos you take are also kept in the gallery, in DCIM/SudoTape.</string>
+    <!-- Settings: Dictation Mode, a new marker's value spoken instead of typed -->
+    <string name="dictate_new_values">Dictate new values</string>
+    <string name="dictation_off">Off: you type the value of each new marker.</string>
+    <string name="dictation_on">On: when you draw a new marker, SudoTape listens, and what you say becomes its value.</string>
+    <string name="dictation_needs_microphone">Dictation needs the microphone. You can allow it for SudoTape in the phone settings.</string>
+    <!-- The editor: a new marker's label while Dictation Mode listens for its value -->
+    <string name="listening">Listening…</string>
+    <string name="not_heard">No value heard. Tap the middle of the marker to type one.</string>
+    <string name="photo_unreadable">The photo could not be added.</string>
+</resources>
